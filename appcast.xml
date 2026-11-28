@@ -1,0 +1,30 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Clipline</title>
+        <item>
+            <title>0.3.2</title>
+            <pubDate>Tue, 29 Sep 2026 12:14:57 -0400</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://gitlab.com/worlddance/clipline-updates/-/raw/main/Clipline-0.3.2-10.dmg" length="6562598" type="application/octet-stream" sparkle:edSignature="J8NUSGgVgs00ooLgAWJriTWl9ZujWoPEwsVVYLZSewuU1yQ8ySB3KrAfGbK7OjAypXKPMQV/TwwX/HQitb6zDA=="/>
+        </item>
+        <item>
+            <title>0.3.1</title>
+            <pubDate>Sun, 27 Sep 2026 08:48:14 -0400</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://gitlab.com/worlddance/clipline-updates/-/raw/main/Clipline-0.3.1-9.dmg" length="6493454" type="application/octet-stream" sparkle:edSignature="ml0ReuuHh5ABdcVdtZxNdi/VNtNyqyGJ3TSfcGm4srrkzyLXwfvJcC6ZbMPvIHvt85Gnott8c9n6jwkCC/UVDw=="/>
+        </item>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Sat, 26 Sep 2026 21:17:13 -0400</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://gitlab.com/worlddance/clipline-updates/-/raw/main/Clipline-0.3.0-8.dmg" length="6421804" type="application/octet-stream" sparkle:edSignature="r48+3kb1JsKJ/ziLP+4xRB5ZCtgaJmHbwigILLn2+emXyqBZojmGzzxm6rqgtZ1JBfiojqGKiTRZFoC61IHCAg=="/>
+        </item>
+    </channel>
+</rss>
