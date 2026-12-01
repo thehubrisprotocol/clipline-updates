@@ -3,6 +3,24 @@
     <channel>
         <title>Clipline</title>
         <item>
+            <title>0.3.5</title>
+            <description><![CDATA[
+                <ul>
+                    <li>See where Return will paste, keep your keyboard selection as cards scroll, and get feedback when pinning or adding to Paste Stack.</li>
+                    <li>Preview the exact output of Paste As in Quick Actions (⌘K).</li>
+                    <li>Find copies made around a remembered clip and save them together on a pinboard.</li>
+                    <li>Drag the file handle on a text card to export code, Markdown, or a table.</li>
+                    <li>Select two text clips to make a pinned snippet with named fields.</li>
+                    <li>Assemble text and screenshots into one paste with headings, bullets, or table rows.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Tue, 01 Dec 2026 13:49:07 -0500</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/clipline-updates/main/Clipline-0.3.5-13.dmg" length="7161767" type="application/octet-stream" sparkle:edSignature="CtT8fSCZM4zLDW3IrlvjDNdLfZHUi/5OmjjhrAAQ2ggvb1y44MS+hJTw1yUT94v+drLehQ4Neya8NNd840TpAw=="/>
+        </item>
+        <item>
             <title>0.3.4</title>
             <pubDate>Tue, 01 Dec 2026 12:57:35 -0500</pubDate>
             <sparkle:version>12</sparkle:version>
@@ -17,14 +35,6 @@
             <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/clipline-updates/main/Clipline-0.3.3-11.dmg" length="6944382" type="application/octet-stream" sparkle:edSignature="cIaH51+xWlIRzlgdZ3jbvSUl+rNCpDRje3IF5goEuy0MAbzcP5YJ9ccTJ2z619q3viXKggBlA8G+oiiczaDKAQ=="/>
-        </item>
-        <item>
-            <title>0.3.2</title>
-            <pubDate>Tue, 29 Sep 2026 12:14:57 -0400</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/clipline-updates/main/Clipline-0.3.2-10.dmg" length="6562598" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
