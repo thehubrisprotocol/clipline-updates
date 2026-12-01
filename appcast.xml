@@ -3,6 +3,14 @@
     <channel>
         <title>Clipline</title>
         <item>
+            <title>0.3.4</title>
+            <pubDate>Tue, 01 Dec 2026 12:57:35 -0500</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/clipline-updates/main/Clipline-0.3.4-12.dmg" length="6974309" type="application/octet-stream" sparkle:edSignature="K8yBEDGXjNumrd6jORIu/ALfVtrGIAyciVRGHwEJn4EZScp2wkXY8WiTLjXSaogYOz3NqLN6uphLouNmMz9BDw=="/>
+        </item>
+        <item>
             <title>0.3.3</title>
             <pubDate>Sat, 28 Nov 2026 15:18:31 -0500</pubDate>
             <sparkle:version>11</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/clipline-updates/main/Clipline-0.3.2-10.dmg" length="6562598" type="application/octet-stream"/>
-        </item>
-        <item>
-            <title>0.3.1</title>
-            <pubDate>Sun, 27 Sep 2026 08:48:14 -0400</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/clipline-updates/main/Clipline-0.3.1-9.dmg" length="6493454" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
